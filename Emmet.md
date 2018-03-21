@@ -96,7 +96,7 @@ The `*` following the `li` tells Emmet to wrap the lines individually from that 
 This is a quick way to create a link to an external stylesheet.  Just type `link:css` and press the <kbd>Tab ↹</kbd> key.  Be wary of getting too lazy and forgetting how this basic tag is structured. :wink:
 
 ##### Rename a Tag with <kbd>⇧</kbd> + <kbd>⌘</kbd> + K 
-Swapping out one tag for another can be a pain, but with Emmet, you just put your cursor inside of the tag you want to change.  Next, press <kbd>⇧</kbd> (shift) + <kbd>⌘</kbd> (command) + K and type the new tag name.  As you type Emmet will update the start and end tags simultaneously.
+Swapping out one tag for another can be a pain, but with Emmet, you just put your cursor inside of the tag you want to change.  Next, press <kbd>⇧</kbd> (shift) + <kbd>⌘</kbd> (command) + K and type the new tag name.  As you type, Emmet will update the start and end tags simultaneously.
 
 ##### Go To Next Edit Point with <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>→</kbd>
 The key combination <kbd>^</kbd> (control) + <kbd>⌥</kbd> (alt/option) + <kbd>→</kbd> (right) will jump you to the next point in your code where you can enter a value or content.
