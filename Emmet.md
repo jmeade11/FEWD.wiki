@@ -4,9 +4,9 @@
 To add Emmet support to Sublime Text, you'll need to install [Package Control](https://packagecontrol.io) first.  Package Control makes it possible to easily find and install hundreds of plugins for Sublime Text.  
 
 1. Follow the instructions [here](https://packagecontrol.io/installation) to install Package Control.
-2. Once Package Control is installed (exit and restart Sublime Text after installation), launch the Package Control by choosing **Sublime Text > Preferences > Package Control** or with the keyboard shortcut <kbd>⌘</kbd> (command) + <kbd>⇧</kbd> (shift) + P.
-3. When the dialog launches, begin typing `install` to jump to the **Package Control: Install Package** option.  
-4. Select the install package option to launch the dialog list of available packages.  Start typing `emmet` to jump to the Emmet package.
+2. Once Package Control is installed (exit and restart Sublime Text after installation), launch the Package Control by choosing **Sublime Text > Preferences > Package Control** or with the keyboard shortcut <kbd>⌘</kbd> (command) + <kbd>⇧</kbd> (shift) + P. <img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/openpackagecontrol.png" alt="Open Package Control in Sublime Text3" width="50%">
+3. When the dialog launches, begin typing `install` to jump to the **Package Control: Install Package** option.  <img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/installpackage.png" alt="Install a package with Package Control in Sublime Text3" width="50%">
+4. Select the install package option to launch the dialog list of available packages.  Start typing `emmet` to jump to the Emmet package. 
 5. Select Emmet and follow any onscreen instructions to install it.
 
 You may have to restart Sublime Text to begin using Emmet.  
