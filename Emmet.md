@@ -69,11 +69,6 @@ Emmet includes **a lot** of shortcuts and features.  Here are some of my favorit
 ##### Insert Lorem Ispsum Placeholder Text with lorem
 To insert lorem placeholder text, just type `lorem` and press the <kbd>Tab ↹</kbd> key.  For example, to add a paragraph with lorem text, type `p>lorem` followed by the <kbd>Tab ↹</kbd> key. 
 
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-    <path d="M0 0h48v48h-48z" fill="none"/>
-    <path d="M42 38v-28c0-2.21-1.79-4-4-4h-28c-2.21 0-4 1.79-4 4v28c0 2.21 1.79 4 4 4h28c2.21 0 4-1.79 4-4zm-25-11l5 6.01 7-9.01 9 12h-28l7-9z"/>
-</svg>
-
 ##### Toggle Comments with <kbd>⌘</kbd> + <kbd>⌥</kbd> + /
 Very often you'll need to comment some code out when you're trying to isolate a problem while debugging issues.  Emmet makes this super easy.  Just select the code that you want to comment out and type: <kbd>⌘</kbd> (command) + <kbd>⌥</kbd> (alt/option) + /.  Uncomment the same way.
 
