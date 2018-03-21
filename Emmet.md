@@ -79,8 +79,7 @@ You've seen me use this in class a lot.  It's extremely helpful for wrapping lis
     Twitter
     Instagram
 
-Select the text and press <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>ENTER</kbd> or <kbd>^</kbd> + W.  At the bottom of the screen, you'll see it reads "Enter Wrap Abbreviation" with a field to the right.<br><img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/wrapwithabbr.png" alt="Emmet wrap with abbrevation" width="50%">  
-Just type the tags you want to wrap the list in, for example: `nav>ul>li*>a` would produce:
+Select the text and press <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>ENTER</kbd> or <kbd>^</kbd> + W.  At the bottom of the screen (see image below), you'll see it reads "Enter Wrap Abbreviation" with a field to the right.  Just type the tags you want to wrap the list in, for example: `nav>ul>li*>a` would produce:
 
     <nav>
       <ul>
@@ -91,6 +90,7 @@ Just type the tags you want to wrap the list in, for example: `nav>ul>li*>a` wou
     </nav>
     
 The `*` following the `li` tells Emmet to wrap the lines individually from that point forward. 
+<br><img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/wrapwithabbr.png" alt="Emmet wrap with abbrevation">  
 
 ##### Creating a Stylesheet Link with link:css
 This is a quick way to create a link to an external stylesheet.  Just type `link:css` and press the <kbd>Tab ↹</kbd> key.  Be wary of getting too lazy and forgetting how this basic tag is structured. :wink:
