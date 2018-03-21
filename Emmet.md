@@ -76,7 +76,9 @@ You've seen me use this in class a lot.  It's extremely helpful for wrapping lis
     Twitter
     Instagram
 
-Select the text and press <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>ENTER</kbd> or <kbd>^</kbd> + W.  At the bottom of the screen, you'll see it reads "Enter Wrap Abbreviation" with a field to the right.  Just type the tags you want to wrap the list in, for example: `nav>ul>li*>a` would produce:
+Select the text and press <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>ENTER</kbd> or <kbd>^</kbd> + W.  At the bottom of the screen, you'll see it reads "Enter Wrap Abbreviation" with a field to the right.  
+![Emmet wrap with abbrevation](https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/wrapwithabbr.png)
+Just type the tags you want to wrap the list in, for example: `nav>ul>li*>a` would produce:
 
     <nav>
       <ul>
@@ -89,7 +91,7 @@ Select the text and press <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>ENTER</kbd> or <k
 The `*` following the `li` tells Emmet to wrap the lines individually from that point forward. 
 
 ##### Creating a Stylesheet Link with link:css
-This is a quick way to create a link to an external stylesheet.  Just type `link:css` and press the <kbd>Tab ↹</kbd> key.  Be wary of getting to lazy and forgetting how this basic tag is structured. :wink:
+This is a quick way to create a link to an external stylesheet.  Just type `link:css` and press the <kbd>Tab ↹</kbd> key.  Be wary of getting too lazy and forgetting how this basic tag is structured. :wink:
 
 ##### Rename a Tag with <kbd>⇧</kbd> + <kbd>⌘</kbd> + K 
 Swapping out one tag for another can be a pain, but with Emmet, you just put your cursor inside of the tag you want to change.  Next, press <kbd>⇧</kbd> (shift) + <kbd>⌘</kbd> (command) + K and type the new tag name.  As you type Emmet will update the start and end tags simultaneously.
