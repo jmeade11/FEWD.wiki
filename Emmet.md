@@ -79,7 +79,7 @@ You've seen me use this in class a lot.  It's extremely helpful for wrapping lis
     Twitter
     Instagram
 
-Select the text and press <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>ENTER</kbd> or <kbd>^</kbd> + W.  At the bottom of the screen (see image below), you'll see it reads "Enter Wrap Abbreviation" with a field to the right.  Just type the tags you want to wrap the list in, for example: `nav>ul>li*>a` would produce:
+Select the text and press <kbd>^</kbd> (control) + <kbd>⌥</kbd> (alt/option) + <kbd>ENTER</kbd> or <kbd>^</kbd> (control) + W.  At the bottom of the screen (see image below), you'll see it reads "Enter Wrap Abbreviation" with a field to the right.  Just type the tags you want to wrap the list in, for example: `nav>ul>li*>a` would produce:
 
     <nav>
       <ul>
