@@ -4,8 +4,8 @@
 To add Emmet support to Sublime Text, you'll need to install [Package Control](https://packagecontrol.io) first.  Package Control makes it possible to easily find and install hundreds of plugins for Sublime Text.  
 
 1. Follow the instructions [here](https://packagecontrol.io/installation) to install Package Control.
-2. Once Package Control is installed (exit and restart Sublime Text after installation), launch the Package Control by choosing **Sublime Text > Preferences > Package Control** or with the keyboard shortcut <kbd>⌘</kbd> (command) + <kbd>⇧</kbd> (shift) + P. <img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/openpackagecontrol.png" alt="Open Package Control in Sublime Text3" width="50%">
-3. When the dialog launches, begin typing `install` to jump to the **Package Control: Install Package** option.  <img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/installpackage.png" alt="Install a package with Package Control in Sublime Text3" width="50%">
+2. Once Package Control is installed (exit and restart Sublime Text after installation), launch the Package Control by choosing **Sublime Text > Preferences > Package Control** or with the keyboard shortcut <kbd>⌘</kbd> (command) + <kbd>⇧</kbd> (shift) + P. <br><img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/openpackagecontrol.png" alt="Open Package Control in Sublime Text3" width="50%">
+3. When the dialog launches, begin typing `install` to jump to the **Package Control: Install Package** option.<br><img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/installpackage.png" alt="Install a package with Package Control in Sublime Text3" width="50%">
 4. Select the install package option to launch the dialog list of available packages.  Start typing `emmet` to jump to the Emmet package. 
 5. Select Emmet and follow any onscreen instructions to install it.
 
@@ -79,8 +79,7 @@ You've seen me use this in class a lot.  It's extremely helpful for wrapping lis
     Twitter
     Instagram
 
-Select the text and press <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>ENTER</kbd> or <kbd>^</kbd> + W.  At the bottom of the screen, you'll see it reads "Enter Wrap Abbreviation" with a field to the right.  
-![Emmet wrap with abbrevation](https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/wrapwithabbr.png)
+Select the text and press <kbd>^</kbd> + <kbd>⌥</kbd> + <kbd>ENTER</kbd> or <kbd>^</kbd> + W.  At the bottom of the screen, you'll see it reads "Enter Wrap Abbreviation" with a field to the right.<br><img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/wrapwithabbr.png" alt="Emmet wrap with abbrevation" width="50%">  
 Just type the tags you want to wrap the list in, for example: `nav>ul>li*>a` would produce:
 
     <nav>
