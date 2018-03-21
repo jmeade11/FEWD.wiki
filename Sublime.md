@@ -49,3 +49,14 @@ This command creates a multiple editing selection (i.e., adds multiple cursors).
 
 #### Skip over adding an element to the selection
 <kbd>⌘</kbd> (command) + <kbd>K</kbd>
+
+### Plugins
+These are my favorite plugins for Sublime Text:
+- [Emmet](https://packagecontrol.io/packages/Emmet)
+- [ColorPicker](https://packagecontrol.io/packages/ColorPicker)
+- [Git Gutter](https://packagecontrol.io/packages/GitGutter)
+- [Sidebar Enhancements](https://packagecontrol.io/packages/SideBarEnhancements)
+- [FileIcons](https://packagecontrol.io/packages/FileIcons)
+
+### Other Helpful Resources
+GA Blog Post: [Sublime Text 3 Tips and Tricks](https://generalassemb.ly/blog/sublime-text-3-tips-tricks-shortcuts/)
