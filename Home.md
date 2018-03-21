@@ -1,8 +1,8 @@
-## Resources
-Links to helpful resources from across the web.
+# Resources
+Links to helpful [resources](https://github.com/jmeade11/FEWD/wiki/Resources) from across the web.
 
 # Tools of the trade
 This is a running list of some tools that will help you be more productive, efficient and/or accurate.
 
-- [Sublime Text3](https://github.com/jmeade11/FEWD/wiki/Sublime): Sublime Text3 is GA's preferred text editor, and for good reason.  It's one of the most powerful and beloved editors for web development.  This page will provide you with helpful tips, shortcuts, and plugins to make you a pro with Sublime and greatly improve your development experience!
+- [Sublime Text3](https://github.com/jmeade11/FEWD/wiki/Sublime): Sublime Text3 is GA's preferred text editor, and one of the most powerful and beloved editors for web development.  This page will provide you with helpful tips, shortcuts, and plugins to make you a pro with Sublime and greatly improve your development experience!
 - [Emmet](https://github.com/jmeade11/FEWD/wiki/Emmet): Emmet is a set of plug-ins for text editors (like Sublime Text, VS Code or Atom) that allow for high-speed coding and editing in HTML, XML, XSL, and other structured code formats via content assist.
