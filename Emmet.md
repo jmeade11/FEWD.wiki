@@ -1,5 +1,5 @@
 ## Emmet
-
+<blink>|</blink>
 ### Installing Emmet
 To add Emmet support to Sublime Text, you'll need to install [Package Control](https://packagecontrol.io) first.  Package Control makes it possible to easily find and install hundreds of plugins for Sublime Text.  
 
