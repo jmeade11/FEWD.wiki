@@ -1,10 +1,11 @@
-/* Header Styles */
+@import url("https://fonts.googleapis.com/css?family=Roboto:300,400,700,900");
+
 * {
   margin: 0;
 }
 html {
   margin: 0 1rem;
-  font-family: Raleway, sans-serif;
+  font-family: "Roboto", sans-serif;
   text-align: center;
   color: gray;
   background-color: #eee;
