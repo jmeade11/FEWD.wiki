@@ -1,6 +1,7 @@
-$('head').append(`
-<link rel="stylesheet" href="https://rawgit.com/wiki/jmeade11/FEWD/css/codepen-styles.css" type="text/css" />
-`);
+$(document).ready(function(){
+  $('head').append(`
+  <link rel="stylesheet" href="https://rawgit.com/wiki/jmeade11/FEWD/css/codepen-styles.css" type="text/css" />
+  `);
   $('body').append(`
 <section class="instructions" id="help">
   <img src="https://cdn.rawgit.com/wiki/jmeade11/FEWD/images/svg/ga-logo.svg" alt="Lab Logo" id="logo">
@@ -21,3 +22,4 @@ $('head').append(`
   $('#btn-help').on('click', function(){
     $('#help').fadeToggle('slow');
   });
+});
