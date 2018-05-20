@@ -1,0 +1,1 @@
+# Forward Emails from Your GoDaddy Domain to Another Email Address
