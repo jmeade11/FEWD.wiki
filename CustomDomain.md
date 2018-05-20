@@ -1,1 +1,1 @@
-# Using Your Custom GoDaddy Domain with GitHub Pages
+## Using Your Custom GoDaddy Domain with GitHub Pages
