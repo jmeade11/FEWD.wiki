@@ -31,3 +31,11 @@
 8. Almost done... now you can go to your GitHub repo for your GitHub Pages site.  It will be at: github.com/_yourusername_/_yourusername_.github.io.  On the **Code** tab, click the button that reads **Create new file**.
 
 <img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/github/newfile.png" alt="Add a CNAME record for your domain" width="75%"><br>
+
+9. Name your new file: **CNAME**.  Make sure it is in all capital letters and has no additional punctuation or characters in the name and add the name of your domain on the first line
+
+<img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/github/CNAMEfile.png" alt="Add a CNAME record for your domain" width="75%"><br>
+
+10. Click the **Commit** button at the bottom of the page. :boom:
+
+<img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/github/commitnewfile.png" alt="Add a CNAME record for your domain" width="75%"><br>
