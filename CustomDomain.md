@@ -34,7 +34,7 @@
 
 9. Name your new file: **CNAME**.  Make sure it is in all capital letters and has no additional punctuation or characters in the name and add the name of your domain on the first line
 
-<img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/github/CNAMEfile.png" alt="Add a CNAME record for your domain" width="75%"><br>
+<img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/github/cnamefile.png" alt="Add a CNAME record for your domain" width="75%"><br>
 
 10. Click the **Commit** button at the bottom of the page. :boom:
 
