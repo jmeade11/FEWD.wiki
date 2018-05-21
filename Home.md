@@ -2,17 +2,17 @@
 Links to helpful [resources](https://github.com/jmeade11/FEWD/wiki/Resources) from across the web.
 
 # Tools of the trade
-This is a running list of some tools that will help you be more productive, efficient and/or accurate.
+These tools will help you be more productive, efficient and/or accurate when coding.
 
 - [Sublime Text3](https://github.com/jmeade11/FEWD/wiki/Sublime): Sublime Text3 is GA's preferred text editor, and one of the most powerful and beloved editors for web development.  This page will provide you with helpful tips, shortcuts, and plugins to make you a pro with Sublime and greatly improve your development experience!
-- [Emmet](https://github.com/jmeade11/FEWD/wiki/Emmet): Emmet is a set of plug-ins for text editors (like Sublime Text, VS Code or Atom) that allow for high-speed coding and editing in HTML, XML, XSL, and other structured code formats via content assist.
+- [Emmet](https://github.com/jmeade11/FEWD/wiki/Emmet): Emmet is a set of plug-ins for text editors (like Sublime Text, VS Code or Atom) that allows for high-speed coding and editing in HTML, XML, XSL, and other structured code formats via content assist.
 
 # Free Hosting and More
 
-- [Host Your Site for Free with GitHub Pages](https://github.com/jmeade11/FEWD/wiki/GitHubPages)
-- [GoDaddy Domain with GitHub Pages](https://github.com/jmeade11/FEWD/wiki/CustomDomain)
-- [FREE Email with GoDaddy Domain](https://github.com/jmeade11/FEWD/wiki/ImprovMX)
-- [Realtime Database with Firebase](https://github.com/jmeade11/FEWD/wiki/Firebase)
+- [Host Your Site for Free with GitHub Pages](https://github.com/jmeade11/FEWD/wiki/GitHubPages): You can host a single website for free with GitHub Pages.  It's a great way to show off your work to the rest of the world!
+- [GoDaddy Domain with GitHub Pages](https://github.com/jmeade11/FEWD/wiki/CustomDomain):  If you want to use a custom domain name that you purchased at GoDaddy.com that the URL to visit your free GitHub Pages site, here's the way to do it.
+- [FREE Email with GoDaddy Domain](https://github.com/jmeade11/FEWD/wiki/ImprovMX): If you don't want to have to pay for GoDaddy's email essentials plan or some other third party email service, you can still allow people to email you at your custom domain and have those emails forwarded to another email address such as your Gmail account.  It's easy and it's free.
+- [Realtime Database with Firebase](https://github.com/jmeade11/FEWD/wiki/Firebase):
 
 # Games
 Links to fun [games](https://github.com/jmeade11/FEWD/wiki/Games) to help you master web skills.
