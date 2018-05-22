@@ -2,7 +2,7 @@
 
 You can host your site for FREE at GitHub pages.  After you have your site up and running, you can even use a [custom domain](https://github.com/jmeade11/FEWD/wiki/CustomDomain) (your own URL) that you can purchase at GoDaddy.com.
 
-These instructions assume that you have a GitHub account and that you have downloaded and installed GitHub Desktop.  If you don't have an account, sign up for FREE at ttps://github.com.  You can download GitHub Desktop for free from https://desktop.github.com/ after you've created an account.
+These instructions assume that you have a GitHub account and that you have downloaded and installed GitHub Desktop.  If you don't have an account, sign up for FREE at https://github.com.  You can download GitHub Desktop for free from https://desktop.github.com/ after you've created an account.
 
 1. To set up your site on GitHub Pages, first create a new repository for your site.  Go to https://github.com/ and sign in.
  Then, click the plus sign to the left of your profile image on the far right of the page header.  **Don't jump ahead.** There is a very special way you'll need to name your site in the next step.
