@@ -34,7 +34,7 @@ If your domain is not currently hosted on another server, you will see that ther
 
 ### Step 5
 
-We need to edit this A record by replacing the value of _Parked_ with the IP address for GitHub's servers.  To do this, click on the pencil icon on the far right of the record entry in the list and replace the word parked in the **Points to *** field with **192.30.252.153**.  Click Save to save your changes. 
+We need to edit this A record by replacing the value of _Parked_ with the IP address for GitHub's servers.  To do this, click on the pencil icon on the far right of the record entry in the list and replace the word parked in the **Points to** field with **192.30.252.153**.  Click Save to save your changes. 
 
 <img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/godaddy/Arecord153.png" alt="Edit the A record with the IP address for GitHub's servers"><br>
 
