@@ -7,6 +7,6 @@
 #### [Free Hosting & More](https://github.com/jmeade11/FEWD/wiki#free-hosting-and-more)
 - [Host Your Site for Free](https://github.com/jmeade11/FEWD/wiki/GitHubPages)
 - [GoDaddy Domain with GitHub Pages](https://github.com/jmeade11/FEWD/wiki/CustomDomain)
-- [FREE Email with GoDaddy Domain](https://github.com/jmeade11/FEWD/wiki/ImprovMX)
-- [Realtime Database with Firebase](https://github.com/jmeade11/FEWD/wiki/Firebase)
+<!-- - [FREE Email with GoDaddy Domain](https://github.com/jmeade11/FEWD/wiki/ImprovMX)-->
+<!-- - [Realtime Database with Firebase](https://github.com/jmeade11/FEWD/wiki/Firebase)-->
 #### [Games](https://github.com/jmeade11/FEWD/wiki/Games)
