@@ -1,5 +1,6 @@
 ### [FEWD Class Wiki](https://github.com/jmeade11/FEWD/wiki)
 #### [Resources](https://github.com/jmeade11/FEWD/wiki/Resources)
+#### [When Do I Use This?](https://github.com/jmeade11/FEWD/wiki/)
 #### [Tools of the Trade](https://github.com/jmeade11/FEWD/wiki#tools-of-the-trade)
 - [Sublime Text3](https://github.com/jmeade11/FEWD/wiki/Sublime)
 - [Emmet](https://github.com/jmeade11/FEWD/wiki/Emmet)
