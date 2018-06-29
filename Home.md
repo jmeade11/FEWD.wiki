@@ -13,7 +13,7 @@ These tools will help you be more productive, efficient and/or accurate when cod
 # Free Hosting and More
 
 - [Host Your Site for Free with GitHub Pages](https://github.com/jmeade11/FEWD/wiki/GitHub-Pages): You can host a single website for free with GitHub Pages.  It's a great way to show off your work to the rest of the world!
-- [GoDaddy Domain with GitHub Pages](https://github.com/jmeade11/FEWD/wiki/CustomDomain):  If you want to use a custom domain name that you purchased at GoDaddy.com that the URL to visit your free GitHub Pages site, here's the way to do it.
+- [GoDaddy Domain with GitHub Pages](https://github.com/jmeade11/FEWD/wiki/Using-a-Custom-Domain):  If you want to use a custom domain name that you purchased at GoDaddy.com that the URL to visit your free GitHub Pages site, here's the way to do it.
 <!-- - [FREE Email with GoDaddy Domain](https://github.com/jmeade11/FEWD/wiki/ImprovMX): If you don't want to have to pay for GoDaddy's email essentials plan or some other third party email service, you can still allow people to email you at your custom domain and have those emails forwarded to another email address such as your Gmail account.  It's easy and it's free.
 - [Realtime Database with Firebase](https://github.com/jmeade11/FEWD/wiki/Firebase): -->
 
