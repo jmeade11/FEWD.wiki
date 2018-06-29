@@ -1,6 +1,9 @@
 # Resources
 Links to helpful [resources](https://github.com/jmeade11/FEWD/wiki/Resources) from across the web.
 
+# When Do I Use This?
+When it comes to coding the web, there are almost always several different approaches to tackling the same challenge.  This part of the wiki tries to steer you toward making good choices among them and includes real world recommendations for when to favor one approach or another.
+
 # Tools of the trade
 These tools will help you be more productive, efficient and/or accurate when coding.
 
