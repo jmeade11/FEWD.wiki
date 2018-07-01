@@ -14,7 +14,7 @@ Floats, Flexbox and Grid were each intended to serve different purposes by the W
 
 ### Float for Layout
 
-Using floats for layout has never been ideal.  Float-based layouts can be very fragile, and often break when margins and padding are added to the floated elements.  Today, we can use the box-sizing property and the calc() value to adjust the width the floated elements to address these issues, but they complicate our job.  Additionally, you cannot force floated elements to be the same height as one another without resorting to complex hacks or Javascript.  This is one of it's main drawbacks and can also cause layouts to fail and break.
+Using floats for layout has never been ideal.  Float-based layouts can be very fragile, and often break when margins and padding are added to the floated elements.  Today, we can use the box-sizing property and the calc() value to adjust the width the floated elements to address these issues, but they complicate our job.  Additionally, you cannot force floated elements to be the same height as one another without resorting to complex hacks or Javascript.  This is one of its main drawbacks and can also cause layouts to fail and break.
 
 #### When to use Float
 
