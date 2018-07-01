@@ -1,1 +1,1 @@
-### [Previous Topic: Selectors ⇽](https://github.com/jmeade11/FEWD/wiki/selectors)
+### [Previous Topic: ⇽ Selectors](https://github.com/jmeade11/FEWD/wiki/selectors)
