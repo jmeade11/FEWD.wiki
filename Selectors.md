@@ -1,1 +1,1 @@
-### [Next Topic: Pseudo Elements ⇾](https://github.com/jmeade11/FEWD/wiki/pseudo-elements)
+### [Next Topic: Pseudo Elements ⇾](pseudo-elements)

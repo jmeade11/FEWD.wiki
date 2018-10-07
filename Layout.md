@@ -1,16 +1,16 @@
 # Page Layout
-Laying out pages and groups of elements on a page often involves the use of floats, flexbox or grid.  Each has advantages and challenges.  
+Laying out pages and groups of elements on a page often involves the use of floats, flexbox or grid.  Each has advantages and challenges.
 
 ## TL;DR Version
 - For entire pages, Grid will be best but it is the newest of the three standards, and therefore has the [lowest support](https://caniuse.com/#feat=css-grid) among them.
 - The float property, which was originally meant to float images within text, can be adapted to handle page layout. It is the oldest standard and has [ubiquitous support](https://caniuse.com/#search=float%3A%20left), making it the best option for addressing the widest range of visitors.
 - Flexbox is great for aligning elements in one direction (vertically *or* horizontally) and controlling the order of elements on the page.  It can be adapted for page layout using flex-wrap and, while it is a newer standard, it has slightly [better support](https://caniuse.com/#feat=flexbox) than grid.
-- If you're undecided on which technique to use for handling page layout, try float or grid. Flexbox isn't really the best choice for laying out a whole page because it only allows us to control the layout in one direction. 
-- Building your page with a basic float layout and then adding grid using [@supports](https://www.sitepoint.com/an-introduction-to-css-supports-rule-feature-queries/) (and including vendor prefixes) will allow you to provide an users with older browsers a fallback experience that is acceptable while using the latest features, but it would greatly increase the complexity of your CSS and may not be worth the cost of maintenance.     
+- If you're undecided on which technique to use for handling page layout, try float or grid. Flexbox isn't really the best choice for laying out a whole page because it only allows us to control the layout in one direction.
+- Building your page with a basic float layout and then adding grid using [@supports](https://www.sitepoint.com/an-introduction-to-css-supports-rule-feature-queries/) (and including vendor prefixes) will allow you to provide an users with older browsers a fallback experience that is acceptable while using the latest features, but it would greatly increase the complexity of your CSS and may not be worth the cost of maintenance.
 
 ## Working with Floats, Flexbox and Grid
 
-Floats, Flexbox and Grid were each intended to serve different purposes by the W3C.  The float property was introduced to allow us to float images within text and reproduce the way that pages are laid out in print.  Once it was widely supported though, it quickly became a way for us to move away from using tables as a means for controlling page layout.  
+Floats, Flexbox and Grid were each intended to serve different purposes by the W3C.  The float property was introduced to allow us to float images within text and reproduce the way that pages are laid out in print.  Once it was widely supported though, it quickly became a way for us to move away from using tables as a means for controlling page layout.
 
 ### Float for Layout
 
@@ -20,11 +20,11 @@ Using floats for layout has never been ideal.  Float-based layouts can be very f
 
 Floats are great if you want to have **text flow around an image or a pull quote**. This is precisely what they were designed to do. Float is also helpful for page layout if you know you really must support very old browsers like Internet Explorer. If your webpage design must be reproduced faithfully for every site visitor, using float will give you the best coverage today.
 
-It would be great if we could build our pages using more modern techniques like grid or flexbox and then simply have a fallback float design for the oldest browsers that don't support them.  Unfortunately, Internet Explorer does not support feature queries using @support.  Therefore, we can't design our base page using a modern technique and then use a logical not with our @support rules to provide support for older browsers that include Internet Explorer 10/11.  
+It would be great if we could build our pages using more modern techniques like grid or flexbox and then simply have a fallback float design for the oldest browsers that don't support them.  Unfortunately, Internet Explorer does not support feature queries using @support.  Therefore, we can't design our base page using a modern technique and then use a logical not with our @support rules to provide support for older browsers that include Internet Explorer 10/11.
 
 ```css
 @supports not (display: grid) {
-  /* This will NOT work in Internet Explorer 
+  /* This will NOT work in Internet Explorer
      because it does not recognize @support 😠*/
 }
 ```
@@ -32,7 +32,7 @@ It would be great if we could build our pages using more modern techniques like 
 There is a hack however that allows you to conditionally load styles for Internet Explorer 10 and 11 with a media query that targets a proprietary Microsoft property. This would be an option for using grid or flexbox as your primary layout mode, but provide at least a comparable experience for those who are still using older versions of Internet Explorer. Read more about this technique [here](https://paper-leaf.com/blog/2014/09/targeting-ie-10-11-browsers-css/).
 
 ### Flexbox
-Flexbox was introduced to provide the ability to control flow in one direction: either horizontally or vertically.  While it is a newer standard, it has fairly good browser support.  Even Internet Explorer 11, although its implementation has tons of bugs, supports flexbox unprefixed.  Flexbox wasn't really designed for page layout either, but it can be adapted for such, and offers some advantages over floats.  Namely, flexbox, by default, stretches it's flex items to fill the entire available space.  This means that flex items won't block wrapping flex items on another row.  
+Flexbox was introduced to provide the ability to control flow in one direction: either horizontally or vertically.  While it is a newer standard, it has fairly good browser support.  Even Internet Explorer 11, although its implementation has tons of bugs, supports flexbox unprefixed.  Flexbox wasn't really designed for page layout either, but it can be adapted for such, and offers some advantages over floats.  Namely, flexbox, by default, stretches it's flex items to fill the entire available space.  This means that flex items won't block wrapping flex items on another row.
 
 #### When to use Flexbox
 Flexbox is a great option for laying out parts of your page. For example, if you have a group of elements that you want to all align in a column or row and you want to be able to have fine-grain control over the placement of the items, flexbox is the ideal option.
@@ -50,4 +50,4 @@ Grid can also be a great option for laying out components. Components are groups
 ### Best Practices
 Using a combination of techniques to achieve the best outcome — mixing flexbox or floats at the element level with grid to layout your overall page for example — is not only perfectly acceptable, it's actually the best way to go.
 
-### [Next Topic: Units of Measurement ⇾](https://github.com/jmeade11/FEWD/wiki/units-of-measurement)
+### [Next Topic: Units of Measurement ⇾](units-of-measurement)

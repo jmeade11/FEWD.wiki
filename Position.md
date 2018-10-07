@@ -1,1 +1,1 @@
-### [Next Topic: Using Transform ⇾](https://github.com/jmeade11/FEWD/wiki/transform)
+### [Next Topic: Using Transform ⇾](transform)
