@@ -107,7 +107,7 @@ Select the text and press <kbd>^</kbd> (control) + <kbd>⌥</kbd> (alt/option) +
     </nav>
     
 The `*` following the `li` tells Emmet to wrap the lines individually from that point forward. 
-<br><img src="https://raw.githubusercontent.com/wiki/jmeade11/FEWD/images/emmet/wrapwithabbr.png" alt="Emmet wrap with abbrevation">  
+<br>[[images/emmet/wrapwithabbr.png|alt=Emmet wrap with abbreviation]]  
 
 ##### Creating a Stylesheet Link with link:css
 This is a quick way to create a link to an external stylesheet.  Just type `link:css` and press the <kbd>Tab ↹</kbd> key.  Be wary of getting too lazy and forgetting how this basic tag is structured. :wink:
