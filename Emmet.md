@@ -1,6 +1,10 @@
 ## Emmet
 ### Installing Emmet
 
+[Jump to Sublime Text3 Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#install-in-sublime-text)
+[Jump to Atom Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#install-in-atom)
+[Jump to Visual Studio Code Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#emmet-and-visual-studio-code)
+
 #### Install in Sublime Text
 To add Emmet support to Sublime Text, you'll need to install [Package Control](https://packagecontrol.io) first.  Package Control makes it possible to easily find and install hundreds of plugins for Sublime Text.  
 
@@ -20,7 +24,7 @@ You may have to restart Sublime Text to begin using Emmet.
 5. When Emmet appears in the results, click the **Install button**.
 
 #### Emmet and Visual Studio Code
-Emmet is built directly into VS Code. No separate install or activation of the Emmet functionality is required.  While the implemementation of Emmet inside of VS Code is exceptional, because it is so tightly integrated into the editor, it can behave very differently than it does in other editors.  Most notably, the use of <kbd>tab</kbd> key is not required in VS Code, instead the expanded code populates directly into the VS Code Suggestions list feature, which can be selected by pressing <kbd>ENTER</kbd>. 
+Emmet is built directly into VS Code. No separate install or activation of the Emmet functionality is required.  While the implementation of Emmet inside of VS Code is exceptional, because it is so tightly integrated into the editor, it can behave very differently than it does in other editors.  Most notably, the use of the <kbd>Tab ↹</kbd> key is not required in VS Code. Instead, the expanded code populates directly into the VS Code Suggestions list feature, which can be selected by pressing <kbd>ENTER</kbd>. 
 
 ### Using Emmet 
 #### Basic Usage
