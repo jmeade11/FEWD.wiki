@@ -2,7 +2,9 @@
 ### Installing Emmet
 
 [Jump to Sublime Text3 Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#install-in-sublime-text)
+
 [Jump to Atom Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#install-in-atom)
+
 [Jump to Visual Studio Code Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#emmet-and-visual-studio-code)
 
 #### Install in Sublime Text
