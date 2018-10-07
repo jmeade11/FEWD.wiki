@@ -1,5 +1,7 @@
 ## Emmet
 ### Installing Emmet
+
+#### Install in Sublime Text
 To add Emmet support to Sublime Text, you'll need to install [Package Control](https://packagecontrol.io) first.  Package Control makes it possible to easily find and install hundreds of plugins for Sublime Text.  
 
 1. Follow the instructions [here](https://packagecontrol.io/installation) to install Package Control.
@@ -9,6 +11,16 @@ To add Emmet support to Sublime Text, you'll need to install [Package Control](h
 5. Select Emmet and follow any onscreen instructions to install it.
 
 You may have to restart Sublime Text to begin using Emmet.  
+
+#### Install in Atom
+1. Launch Atom.
+2. Go to **Atom** > **Preferences** on the menubar.
+3. From the menu on the left side of the preferences, choose **Install**.
+4. Search *"emmet"* in the install search bar.
+5. When Emmet appears in the results, click the **Install button**.
+
+#### Emmet and Visual Studio Code
+Emmet is built directly into VS Code. No separate install or activation of the Emmet functionality is required.  While the implemementation of Emmet inside of VS Code is exceptional, because it is so tightly integrated into the editor, it can behave very differently than it does in other editors.  Most notably, the use of <kbd>tab</kbd> key is not required in VS Code, instead the expanded code populates directly into the VS Code Suggestions list feature, which can be selected by pressing <kbd>ENTER</kbd>. 
 
 ### Using Emmet 
 #### Basic Usage
