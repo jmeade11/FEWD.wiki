@@ -1,11 +1,11 @@
 ## Emmet
 ### Installing Emmet
 
-[Jump to Sublime Text3 Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#install-in-sublime-text)
+[Jump to Sublime Text3 Instructions](Emmet#install-in-sublime-text)
 
-[Jump to Atom Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#install-in-atom)
+[Jump to Atom Instructions](Emmet#install-in-atom)
 
-[Jump to Visual Studio Code Instructions](https://github.com/jmeade11/FEWD/wiki/Emmet#emmet-and-visual-studio-code)
+[Jump to Visual Studio Code Instructions](Emmet#emmet-and-visual-studio-code)
 
 #### Install in Sublime Text
 To add Emmet support to Sublime Text, you'll need to install [Package Control](https://packagecontrol.io) first.  Package Control makes it possible to easily find and install hundreds of plugins for Sublime Text.  
