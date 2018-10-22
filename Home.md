@@ -9,6 +9,7 @@ These tools will help you be more productive, efficient and/or accurate when cod
 
 - [Sublime Text3](Sublime): Sublime Text3 is GA's preferred text editor, and one of the most powerful and beloved editors for web development.  This page will provide you with helpful tips, shortcuts, and plugins to make you a pro with Sublime and greatly improve your development experience!
 - [Emmet](Emmet): Emmet is a set of plug-ins for text editors (like Sublime Text, VS Code or Atom) that allows for high-speed coding and editing in HTML, XML, XSL, and other structured code formats via content assist.
+- [Browsersync](Browsersync):  Browsersync is a simply to install live-reload server that you can run locally to speed up your development.  This doc contains instructions to add a shortcut (an alias) in Terminal for launching the server, serving the current directory and watching for changes -- all with a one word command.
 
 # Free Hosting and More
 
