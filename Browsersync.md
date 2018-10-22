@@ -46,50 +46,38 @@ Scroll to the end of this file as we’ll be including our additions at the very
 The first line to add will be used to get the current local IP address of your computer. This will come in handy if and when you’re testing something elsewhere other than your home network.
 
 Add this to your file:
+```bash
 
 export LOCAL_IP=`ipconfig getifaddr en0`
-This line creates a new variable called $LOCAL_IP and stores your local network IP address. Why do we need this information? You’ll soon find out!
 
-Setup the serve command alias
-The other line we need to add is the actual command alias which will start the Browsersync server.
+```
+This line creates a new variable called $LOCAL_IP and stores your local network IP address. With this information, we can now configure the server to provide an external address that we can use to go to our website with any other device that is connected to the same network (e.g., on the same wifi)!
+
+#### Setup the serve command alias
+The other line we need to add is the actual command alias which will start the Browsersync server.  Make sure to put this one *after* the `$LOCAL_IP` one we just added in the step above.
 
 Add this line to your shell configuration file:
-
+```bash
 alias serve="browser-sync start -s -f . --no-notify --host $LOCAL_IP --port 9000"
+```
+
 Let’s breakdown what’s in this line.
 
-The first part, alias, tells our shell environment that we want to create a new, custom command.
-Whatever comes after alias is the command that we type. In this case, our command will be, “serve.” The string that’s set to this command is what actually gets run in the background.
-The browser-sync start command is what starts up the Browsersync server.
-The -s option runs the local server.
-The -f option tell Browsersync which files to watch. In this case we use the dot . character to denote the current Terminal directory.
-Normally when connecting to a Browsersync server there’s a little message to signify a connection. We use the --no-verify option to remove this feature.
-The --host option sets the IP address of the host computer. This is where we use the $LOCAL_IP variable we created earlier.
-Finally, the --port option denotes which port our server should run on.
-Note: Checkout all the other Browsersync command line options available to customize your server!
+- The first part, alias, tells our shell environment that we want to create a new, custom command.
+- Whatever comes after alias is the command that we type. In this case, our command will be, “serve.” The string that’s set to this command is what actually gets run in the background.
+- The browser-sync start command is what starts up the Browsersync server.
+- The -s option runs the local server.
+- The -f option tell Browsersync which files to watch. In this case we use the dot . character to denote the current Terminal directory.
+- Normally when connecting to a Browsersync server there’s a little message to signify a connection. We use the --no-verify option to remove this feature.
+- The --host option sets the IP address of the host computer. This is where we use the $LOCAL_IP variable we created earlier.
+- Finally, the --port option denotes which port our server should run on.
 
+### Run the command
+In your Terminal, change directories to somewhere with project files that you’re working on. The easiest way to do this in Terminal is to type `cd ` (with a space after it), then drag the folder you want to switch to onto the terminal window from Finder and press <kbd>ENTER</kbd>.
 
-Screenshot of Atom editor, with the .bashrc file open for editing. The two lines described above are seen in place.
-Now, let’s save the file and try out the new serve command!
-
-Run the command
-In your Terminal, change directories to somewhere with project files that you’re working on. For example, I’m checking out a change I’ve made on The A11Y Project site, and I want to test it locally.
-
-Since my copy of the site is in ~/Sites/a11yproject.com/_site, I’d issue the following command to change to this directory:
-
-cd ~/Sites/a11yproject.com/_site
-In this directory there’s an index.html file with content and style sheets linked from a subdirectory, along with all the other files to make up the site.
-
-I’m going to run the serve command from here:
-
+Next, just type your command to launch the server.
+```bash
 serve
-Your Terminal should output information like the following, as well as open your default browser and load the index.html page automatically:
+```
 
-
-Screenshot of Hyper Terminal, displaying the output of the “serve” command. The resulting text displays, “Access URLs:” with a listing of available, local URLs to connect to. The list includes, “Local: http://localhost:9000” and “External: http://192.168.0.9:9000.” Below a message reads, “Serving files from: ./ Watching files…”
-As displayed in the Terminal output, the “Local:” IP value is that of your own computer, http://localhost:9000. However, the “External:” IP is what’s interesting here. This is yet another benefit and use of the $LOCAL_IP variable in the shell configuration file.
-
-The $LOCAL_IP variable adds a quick note of your current, local network IP address when starting up your server.
-Use this value when you want to test on a mobile, tablet, or other computing device with a browser!
-
-Checkout the serve command in action! 
+Your Terminal should output information with the addresses that it's running, as well as open your default browser and load the index.html page automatically. :tada:
