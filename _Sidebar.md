@@ -4,6 +4,7 @@
 #### [Tools of the Trade](#tools-of-the-trade)
 - [Sublime Text3](Sublime)
 - [Emmet](Emmet)
+- [Browsersync](Browsersync)
 #### [Free Hosting & More](#free-hosting-and-more)
 - [Host Your Site for Free](GitHub-Pages)
 - [GoDaddy Domain with GitHub Pages](Using-a-Custom-Domain)
