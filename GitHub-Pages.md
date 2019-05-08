@@ -93,7 +93,7 @@ Now, we're going to push our files.  Click the **Push origin** button in the Git
 ### Step 13
 Back to GitHub in your browser, refresh the browser page to see that your files are now in your GitHub repository!
 
-[[images/github/filesinrepo.png|alt=Refresh the browser page to see that your files are now in your repository."><br>
+[[images/github/filesinrepo.png|alt=Refresh the browser page to see that your files are now in your repository.]]<br>
 
 ***
 
