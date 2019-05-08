@@ -13,7 +13,7 @@ Next, we’ll use npm to install our server application, Browsersync! This is th
 
 Type and run the following command:
 ```bash
-sudo npm install -g browser-sync
+npm install -g browser-sync
 ```
 
 This will install browser-sync “globally” so that you can use it to serve and test your work in any directory on your computer.
